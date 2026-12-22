@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delivered-roas-auditor"
+version = "0.1.0"
+description = "Recompute ad ROAS on delivered COD cash, not placed orders: campaign verdicts, true CPA, break-even spend and delivery rate."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["roas", "cod", "f-commerce", "bangladesh", "facebook-ads", "ecommerce"]
+
+[project.scripts]
+delivered-roas-auditor = "delivered_roas_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["delivered_roas_auditor*"]

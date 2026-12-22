@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0b1f3a"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#ffffff">
+    <rect x="30" y="60" width="210" height="80" rx="12" fill="#12325e" stroke="#d4af37"/>
+    <text x="55" y="95">Ads export CSV</text>
+    <text x="55" y="122" font-size="16" fill="#9fb3cc">spend · reported</text>
+    <rect x="30" y="175" width="210" height="80" rx="12" fill="#12325e" stroke="#d4af37"/>
+    <text x="55" y="210">Order outcomes</text>
+    <text x="55" y="237" font-size="16" fill="#9fb3cc">delivered · returned</text>
+    <rect x="330" y="115" width="210" height="80" rx="12" fill="#12325e" stroke="#d4af37"/>
+    <text x="358" y="150">Join + metrics</text>
+    <text x="358" y="177" font-size="16" fill="#9fb3cc">campaign / adset / ad</text>
+    <rect x="630" y="115" width="210" height="80" rx="12" fill="#12325e" stroke="#d4af37"/>
+    <text x="658" y="150">Verdict engine</text>
+    <text x="658" y="177" font-size="16" fill="#9fb3cc">scale · fix · kill</text>
+    <rect x="930" y="115" width="240" height="80" rx="12" fill="#12325e" stroke="#d4af37"/>
+    <text x="958" y="150">EN / BN / JSON / CSV</text>
+    <text x="958" y="177" font-size="16" fill="#9fb3cc">strict exit for automation</text>
+    <g stroke="#d4af37" stroke-width="3" fill="none">
+      <path d="M240 100 L330 140"/>
+      <path d="M240 215 L330 175"/>
+      <path d="M540 155 L630 155"/>
+      <path d="M840 155 L930 155"/>
+    </g>
+  </g>
+</svg>

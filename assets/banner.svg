@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="0" y="344" width="1200" height="4" fill="#d4af37"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="120" font-size="30" fill="#d4af37" letter-spacing="6">DELIVERED ROAS AUDITOR</text>
+    <text x="70" y="195" font-size="54" font-weight="bold" fill="#ffffff">Placed ROAS lies.</text>
+    <text x="70" y="262" font-size="54" font-weight="bold" fill="#ffffff">Delivered cash doesn’t.</text>
+    <text x="70" y="312" font-size="24" fill="#9fb3cc">Campaign audit on delivered COD cash — scale, fix delivery, or kill.</text>
+  </g>
+  <g transform="translate(950,70)">
+    <rect x="0" y="90" width="46" height="130" rx="6" fill="#33507a"/>
+    <rect x="66" y="150" width="46" height="70" rx="6" fill="#d4af37"/>
+    <rect x="132" y="40" width="46" height="180" rx="6" fill="#33507a"/>
+    <text x="0" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9fb3cc">placed → delivered</text>
+  </g>
+</svg>
